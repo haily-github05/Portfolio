@@ -490,17 +490,20 @@ h2 {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
 .cv-download {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 20px;
-  border-radius: 24px;
-  background: white;
-  color: #19364e;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: #19364e;
+  color: white;
+  white-space: nowrap;
+  font-size: 14px;
   font-weight: 600;
 }
-.cv-download:hover { background: var(--accent); }
+.cv-download:hover { background: var(--blue); }
 @media (max-width: 760px) {
   .contact { grid-template-columns: 1fr; max-width: 576px; }
   .contact-info { padding: 24px 7%; border-radius: 18px 18px 0 0; }
@@ -713,4 +716,12 @@ footer {
   width: 100%;
   height: auto;
   border-radius: 10px;
+}
+
+@media (max-width: 720px) {
+  html { scroll-padding-top: 108px; }
+  .nav { height: auto; flex-wrap: wrap; gap: 10px; padding-block: 10px; }
+  .navlinks { order: 1; width: 100%; justify-content: space-between; }
+  .navlinks a:nth-child(3) { display: inline; }
+  .cv-download { padding: 9px 10px; font-size: 13px; gap: 6px; }
 }
